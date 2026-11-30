@@ -112,7 +112,7 @@ My thesis "#thesis.title", was submitted on #thesis.thesis.date.display("[day]th
 
 #for data in projects.values() {
   if "poster" in data [
-    - #data.title, #data.poster.where #render-links(data.poster.links)
+    - "#data.title", #data.poster.where #render-links(data.poster.links)
   ]
 }
 
@@ -125,7 +125,7 @@ My thesis "#thesis.title", was submitted on #thesis.thesis.date.display("[day]th
 }).flatten().sorted(key: x => x.date).rev()
 
 #for t in talks [
-  - #t.date.display("[month repr:long] [year]"): #t.name, #t.where #render-links(t.links)
+  - #t.date.display("[month repr:long] [year]"): #t.name, #t.where #render-links(t.at("links", default: (:)))
 ]
 
 = Posts
@@ -172,7 +172,7 @@ My thesis "#thesis.title", was submitted on #thesis.thesis.date.display("[day]th
 
 I have attended the following events:
 
-- #link("https://conferences.inf.ed.ac.uk/rubberduq/")[RubberDUQ workshop], 16th-18th September 2026, which I helped organise.
+- #link("https://conferences.inf.ed.ac.uk/rubberduq/")[RubberDUQ workshop], which I helped organise.
 - #link("https://spli.scot/spls/meetings/2026/june/")[SPLS 10th June], which I organised.
 - #link("https://spli.scot/spls/meetings/2026/february/")[SPLS 11th February]
 - #link("https://popl26.sigplan.org/")[POPL 2026], where I chaired the "Functional Programming" session.

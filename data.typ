@@ -254,8 +254,7 @@
     title: "Quantum Programming with Projective Predicates",
     talk: (
       where: "RubberDUQ workshop",
-      date: datetime(day: 16, month: 9, year: 2026),
-      links: (:)
+      date: datetime(day: 16, month: 9, year: 2026)
     )
   ),
   eso-typecheck: (
@@ -321,8 +320,7 @@
       ),
       (
         where: "Birmingham theory group lab lunch",
-        date: datetime(day: 25, month: 9, year: 2020),
-        links: (:)
+        date: datetime(day: 25, month: 9, year: 2020)
       )
     )
   )
