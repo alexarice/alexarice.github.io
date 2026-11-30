@@ -250,6 +250,14 @@
       )
     ),
   ),
+  phase-2: (
+    title: "Quantum Programming with Projective Predicates",
+    talk: (
+      where: "RubberDUQ workshop",
+      date: datetime(day: 16, month: 9, year: 2026),
+      links: (:)
+    )
+  ),
   eso-typecheck: (
     title: "Implementing a Typechecker for an Esoteric Language",
     talk: (
