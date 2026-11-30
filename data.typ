@@ -1,13 +1,19 @@
 #let render-coauthors(coauthors) = {
   if coauthors.len() == 0 { return }
   [ with ]
-  if coauthors.len() > 1 { coauthors.push("and " + coauthors.pop()) }
+  let coauthors = coauthors
+  if coauthors.len() > 1 { coauthors = coauthors.slice(0, -1) + ("and " + coauthors.last(),) }
   if coauthors.len() <= 2 {
     coauthors.join(" ")
   } else {
     coauthors.join(", ")
   }
 }
+
+// Build the canonical URL from just the identifier, so call sites do not
+// repeat the scheme by hand.
+#let arxiv(id) = "https://arxiv.org/abs/" + id
+#let doi(id) = "https://doi.org/" + id
 
 #let projects = (
   thesis: (
@@ -16,7 +22,7 @@
       date: datetime(day: 18, month: 4, year: 2024),
       links: (
         pdf: "pub/thesis.pdf",
-        arxiv: "https://arxiv.org/abs/2502.17068"
+        arxiv: arxiv("2502.17068")
       )
     ),
   ),
@@ -52,7 +58,7 @@
       preprint: (
         links: (
           pdf: "pub/orchestras.pdf",
-          arxiv: "https://arxiv.org/abs/2607.09605",
+          arxiv: arxiv("2607.09605"),
         )
       )
     )
@@ -68,7 +74,7 @@
       preprint: (
         links: (
           pdf: "pub/instruments.pdf",
-          arxiv: "https://arxiv.org/abs/2606.28291",
+          arxiv: arxiv("2606.28291"),
         )
       )
     )
@@ -86,8 +92,8 @@
         year: "2026",
         links: (
           pdf: "pub/phase.pdf",
-          arxiv: "https://arxiv.org/abs/2507.11676",
-          doi: "https://dl.acm.org/doi/10.1145/3776731",
+          arxiv: arxiv("2507.11676"),
+          doi: doi("10.1145/3776731"),
         )
       )
     ),
@@ -122,8 +128,8 @@
         year: "2024",
         links: (
           pdf: "pub/sua.pdf",
-          arxiv: "https://arxiv.org/abs/2302.05303",
-          doi: "https://dl.acm.org/doi/10.1145/3661814.3662102",
+          arxiv: arxiv("2302.05303"),
+          doi: doi("10.1145/3661814.3662102"),
         )
       )
     ),
@@ -148,8 +154,8 @@
         year: "2022",
         links: (
           pdf: "pub/strict-units.pdf",
-          arxiv: "https://arxiv.org/abs/2007.08307",
-          doi: "https://dl.acm.org/doi/10.1145/3531130.3533363"
+          arxiv: arxiv("2007.08307"),
+          doi: doi("10.1145/3531130.3533363")
         )
       )
     ),
@@ -171,7 +177,7 @@
       preprint: (
         links: (
           pdf: "pub/strict-assoc.pdf",
-          arxiv: "https://arxiv.org/abs/2109.01513"
+          arxiv: arxiv("2109.01513")
         )
       )
     ),
@@ -192,7 +198,7 @@
         year: "2023",
         links: (
           pdf: "pub/lin-inf-extended.pdf",
-          arxiv: "https://arxiv.org/abs/2111.05209",
+          arxiv: arxiv("2111.05209"),
           lmcs: "https://lmcs.episciences.org/11337"
         )
       ),
@@ -220,7 +226,7 @@
       preprint: (
         links: (
           pdf: "pub/inverses.pdf",
-          arxiv: "https://arxiv.org/abs/2008.10307",
+          arxiv: arxiv("2008.10307"),
           formalisation: "/Inverses",
           github: "https://github.com/alexarice/Inverses"
         )
