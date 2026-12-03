@@ -137,7 +137,7 @@
       where: "LICS",
       date: datetime(day: 8, month: 7, year: 2024),
       links: (
-        slides: "talk/sua.pdf"
+        slides: "talks/sua.pdf"
       )
     )
   ),
