@@ -172,6 +172,7 @@ My thesis "#thesis.title", was submitted on #thesis.thesis.date.display("[day]th
 
 I have attended the following events:
 
+- Guppy workshop, 9th December 2026
 - #link("https://conferences.inf.ed.ac.uk/rubberduq/")[RubberDUQ workshop], which I helped organise.
 - #link("https://spli.scot/spls/meetings/2026/june/")[SPLS 10th June], which I organised.
 - #link("https://spli.scot/spls/meetings/2026/february/")[SPLS 11th February]

@@ -48,10 +48,19 @@
       "Robert I. Booth",
     ),
     talk: (
-      where: "Birmingham theory group seminar",
-      date: datetime(day: 13, month: 2, year: 2026),
-      links: (
-        slides: "talks/brum-talk.pdf"
+      (
+        where: "Guppy workshop",
+        date: datetime(day: 9, month: 12, year: 2026),
+        links: (
+          slides: "talks/guppy.pdf"
+        )
+      ),
+      (
+        where: "Birmingham theory group seminar",
+        date: datetime(day: 13, month: 2, year: 2026),
+        links: (
+          slides: "talks/brum-talk.pdf"
+        )
       )
     ),
     paper: (
