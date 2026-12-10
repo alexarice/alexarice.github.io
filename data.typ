@@ -49,6 +49,7 @@
     ),
     talk: (
       (
+        name: "Understanding Hybrid Computations through Quantum Instruments",
         where: "Guppy workshop",
         date: datetime(day: 9, month: 12, year: 2026),
         links: (
